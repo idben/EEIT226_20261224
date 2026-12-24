@@ -44,7 +44,7 @@ import MyButton4 from './components/MyButton4.vue';
       加入我的最愛
     </MyButton1>
     <br><br>
-    <hr>
+    <hr class="border border-primary border-2">
     <MyButton4 text="註冊" size="lg" :icons="['fa-solid', 'fa-registered']" />
     <MyButton4 text="登入" size="md" :icons="['fa-solid', 'fa-right-to-bracket']" />
     <MyButton4 text="加入我的最愛" size="sm" :icons="['fa-solid', 'fa-bookmark']" />

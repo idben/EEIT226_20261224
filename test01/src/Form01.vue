@@ -1,5 +1,5 @@
 <script setup>
-import { ref } from 'vue';
+import { ref, watch } from 'vue';
 
 
 const name = ref('')
@@ -11,6 +11,19 @@ const agree = ref(false)
 const interests = ref([])
 const gender = ref('')
 const country = ref('')
+
+const cities = {
+  '台北市': ['中正區', '大安區', '信義區'],
+  '新北市': ['板橋區', '中和區', '永和區'],
+  '桃園市': ['桃園區', '中壢區', '八德區']
+}
+const city = ref('')
+const dist = ref('')
+// console.log(cities[city.value]);
+
+watch(city, () => {
+    dist.value = ''
+})
 </script>
 <template>
     <div class="container py-3">
@@ -106,6 +119,31 @@ const country = ref('')
             </select>            
         </div>
         <p class="text-end mb-2">{{ country }}</p>
+
+        <div class="input-group mb-1">
+            <span class="input-group-text">國家</span>
+            <select v-model="city" class="form-select">
+                <option value="">請選擇縣市</option>
+                <option
+                    v-for="(_, name) in cities"
+                    :key="name"
+                    :value="name"
+                >
+                    {{ name }}
+                </option>
+            </select>
+            
+            <select v-model="dist" class="form-select">
+                <option value="">請選擇行政區</option>
+                <option
+                    v-for="value in cities[city]"
+                    :key="value"
+                >
+                    {{ value }}
+                </option>
+            </select> 
+        </div>
+        <p class="text-end mb-2">{{ city }}, {{ dist }}</p>
 
     </div>
 </template>
