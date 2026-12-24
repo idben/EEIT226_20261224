@@ -121,7 +121,7 @@ watch(city, () => {
         <p class="text-end mb-2">{{ country }}</p>
 
         <div class="input-group mb-1">
-            <span class="input-group-text">國家</span>
+            <span class="input-group-text">地址</span>
             <select v-model="city" class="form-select">
                 <option value="">請選擇縣市</option>
                 <option
