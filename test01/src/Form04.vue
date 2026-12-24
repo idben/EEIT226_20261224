@@ -14,7 +14,7 @@ const form = reactive({
 </script>
 <template>
     <div class="container py-3">
-        <h1>輸入欄位 v-model 的綁定</h1>
+        <h1>reactive 管理表單的響應式資料</h1>
         <div class="input-group mb-1">
             <span class="input-group-text">姓名</span>
             <input v-model="form.name" type="text" class="form-control" autofocus>
