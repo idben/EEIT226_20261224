@@ -22,7 +22,7 @@ watch(
         <h1>watch reactive</h1>
         <div class="input-group mb-1">
             <span class="input-group-text">姓名</span>
-            <input v-model="user.name" type="text" class="form-control" autofocus>
+            <input v-model.lazy="user.name" type="text" class="form-control" autofocus>
         </div>
 
         <div class="input-group mb-1">
