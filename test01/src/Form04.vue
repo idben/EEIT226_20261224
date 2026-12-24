@@ -1,12 +1,6 @@
 <script setup>
 import { reactive, ref, watch } from 'vue';
 
-
-const name = ref('')
-const password = ref('')
-const agree = ref(false)
-const gender = ref('')
-
 const form = reactive({
     name: '',
     email: '',
