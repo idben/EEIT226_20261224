@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import MyButton1 from './components/MyButton1.vue';
 import MyButton3 from './components/MyButton3.vue';
+import MyButton4 from './components/MyButton4.vue';
 
 </script>
 
@@ -42,6 +43,11 @@ import MyButton3 from './components/MyButton3.vue';
     <MyButton1 size="lg">
       加入我的最愛
     </MyButton1>
+    <br><br>
+    <hr>
+    <MyButton4 text="註冊" size="lg" :icons="['fa-solid', 'fa-registered']" />
+    <MyButton4 text="登入" size="md" :icons="['fa-solid', 'fa-right-to-bracket']" />
+    <MyButton4 text="加入我的最愛" size="sm" :icons="['fa-solid', 'fa-bookmark']" />
   </div>
 </template>
 <style scoped></style>
